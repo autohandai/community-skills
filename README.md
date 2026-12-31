@@ -19,10 +19,10 @@ Instead of repeatedly explaining your stack, conventions, or architecture patter
 curl -fsSL https://autohand.ai/install | sh
 
 # npm
-npm install -g autohand
+npm install -g autohand-cli
 
 # bun
-bun install -g autohand
+bun install -g autohand-cli
 ```
 
 ### 2. Discover skills for your project
